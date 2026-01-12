@@ -11,7 +11,7 @@ This roadmap outlines the **planned focus areas, priorities, and themes for Espr
 * With rapid advances in **AI-assisted development**, major IDE innovation is increasingly happening in VS Code, Cursor, and other modern IDEs, driven by tight AI integrations.
 * In 2026, **Espressif-IDE (Eclipse-based)** will not take up major new feature enhancements.
 * Focus for Espressif-IDE will remain on: High-priority support and maintenance, bug fixes and stability and compatibility with new ESP-IDF releases and targets
-* **VS Code** will be the primary IDE for new features and AI-driven workflows for ESP-IDF development.
+* **[VSCode](https://github.com/espressif/vscode-esp-idf-extension/)** will be the primary IDE for new features and AI-driven workflows for ESP-IDF development.
 
 > This is a prioritization decision, not deprecation. Espressif-IDE will continue to be actively supported.
 
@@ -40,7 +40,7 @@ This roadmap outlines the **planned focus areas, priorities, and themes for Espr
 
 ### Component Manager & Editor Experience
 
-* [ ] Add search capability in Component Manager editor.
+* [ ] Add search capability in Component Manager editor - [IEP-1663](https://jira.espressif.com:8443/browse/IEP-1663)
 * [ ] Support search by name, namespace, and keywords.
 
 ### Eclipse CDT & LSP Modernization
