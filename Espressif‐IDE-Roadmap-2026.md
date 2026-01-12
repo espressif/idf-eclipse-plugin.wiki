@@ -43,14 +43,14 @@ This roadmap outlines the **planned focus areas, priorities, and themes for Espr
 * [ ] Add search capability in Component Manager editor - [IEP-1663](https://jira.espressif.com:8443/browse/IEP-1663)
 * [ ] Support search by name, namespace, and keywords.
 
-### Eclipse CDT & LSP Modernization
+### Eclipse CDT & LSP Support
 
 * [ ] Validate Espressif-IDE against Eclipse CDT 2026 releases.
 * [ ] Adopt CDT LSP and fix code intelligence issues.
 
 ### IDF Terminal & Developer Experience
 
-* [ ] Improve IDF Terminal with activation script.
+* [ ] Automatically run IDF activation Script on Terminal startup.
 * [ ] Replace old tm.terminal plugins.
 * [ ] Perform code cleanups, remove dead code, and apply proper formatting.
 
@@ -62,6 +62,18 @@ This roadmap outlines the **planned focus areas, priorities, and themes for Espr
 
 * [ ] Improve OpenOCD detection scripts and capability handling.
 * [ ] Use metadata in esp-config.json instead of parsing version strings.
+* [ ] Unstable debugging issues.
+
+### CI Improvements
+
+* [ ] Add arm64 Linux builds.
+* [ ] Add arm64 Windows builds.
+
+### Documentation and Tutorials
+
+* [ ] Make sure to have up-to-date documentation which covers EIM integration.
+* [ ] Maintain Chinese translations.
+* [ ] Create tutorial for each functionality.
 
 ### Quality, Maintenance & Technical Debt
 
